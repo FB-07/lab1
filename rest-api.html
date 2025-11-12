@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REST API e Integração com Java</title>
+</head>
+<body>
+    <nav>
+        <h2>REST API e Integração com Java</h2>
+        <a href="index.html">Home</a>
+        <a href="piadas.html">Piadas</a>
+    </nav>
+
+    <main>
+        <section>
+            <h3>O que é uma REST API:</h3>
+            <p>Uma REST API é uma interface de programação de aplicações (API) que segue os princípios da arquitetura REST (Representational State Transfer), utilizada para permitir a comunicação entre diferentes sistemas através da web. Ela funciona como um conjunto de regras que definem como os serviços web se comunicam, usando o protocolo HTTP para que um cliente (como um aplicativo) possa solicitar recursos de um servidor (como um banco de dados).</p>
+        </section>
+
+        <section>
+            <h3>Como funciona?</h3>
+            <ul>
+                <li><strong>HTTP e métodos:</strong> As solicitações são feitas usando métodos HTTP padrão, como <code>GET</code> (obter dados), <code>POST</code> (criar dados), <code>PUT</code> (atualizar dados) e <code>DELETE</code> (excluir dados).</li>
+                <li><strong>URIs/Endpoints:</strong> Cada recurso (como um cliente ou um produto) é identificado por um URL único, também chamado de endpoint.</li>
+                <li><strong>Formato de dados:</strong> As respostas do servidor são frequentemente formatadas em <code>JSON</code> (mas podem ser em outros formatos como XML), contendo os dados solicitados.</li>
+                <li><strong>Sem estado:</strong> Cada requisição feita ao servidor é independente e não armazena informações do cliente entre as chamadas. O servidor não mantém o "estado" da sessão do cliente.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Vantagens principais</h3>
+            <ul>
+                <li><strong>Flexibilidade:</strong> Permite a integração de diferentes sistemas, serviços e plataformas (como pagamentos, redes sociais, etc.).</li>
+                <li><strong>Desempenho:</strong> É otimizada para lidar com um grande volume de requisições.</li>
+                <li><strong>Manutenção:</strong> Permite atualizações e manutenção de serviços sem afetar outros componentes do sistema.</li>
+                <li><strong>Desenvolvimento:</strong> Facilita o desenvolvimento e o consumo de serviços web de forma ágil.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Exemplos de requisições</h3>
+            <p>GET - Obter dados de um utilizador:</p>
+            <ul><li>GET https://api.exemplo.com/utilizadores/1</li></ul>
+
+            <p>POST - Criar um novo utilizador:</p>
+            <ul><li>POST https://api.exemplo.com/utilizadores</li></ul>
+            <ul><li>{ "nome": "Maria", "email": "maria@email.com" }</li></ul>
+
+            <p>PUT - Atualizar um utilizador:</p>
+            <ul><li>PUT https://api.exemplo.com/utilizadores/1</li></ul>
+            <ul><li>{ "nome": "Maria Silva", "email": "maria.silva@email.com" }</li></ul>
+
+            <p>DELETE - Eliminar um utilizador:</p>
+            <ul><li>DELETE https://api.exemplo.com/utilizadores/1</li></ul>
+        </section>
+
+        <section>
+            <h3>Ferramentas úteis para trabalhar com APIs REST</h3>
+            <ul>
+                <li>Postman: Testar e criar requisições HTTP de forma visual.</li>
+                <li>Insomnia: Alternativa ao Postman para testar APIs.</li>
+                <li>cURL: Fazer requisições HTTP diretamente do terminal.</li>
+                <li>Swagger / OpenAPI: Documentar e testar APIs de forma interativa.</li>
+                <li>Java (Spring Boot): Criar APIs REST no backend.</li>
+            </ul>
+        </section>
+    </main>
+</body>
+</html>
